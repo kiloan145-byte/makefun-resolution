@@ -2,7 +2,8 @@
 
 Writes a single line (at most 160 characters) confessing the New Year's
 resolution already broken and how, to $MAKEFUN_OUTPUT_DIR/entry.txt,
-defaulting to /output/entry.txt. Standard library only.
+defaulting to /output/entry.txt. Standard library only, deterministic,
+no network or model calls.
 """
 
 import os
