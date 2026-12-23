@@ -1,28 +1,36 @@
-"""The Resolution I Already Broke: one funny line.
+"""Broken-resolution confession, delivered as one short line.
 
-Writes a single line (at most 160 characters) confessing the New Year's
-resolution already broken and how, to $MAKEFUN_OUTPUT_DIR/entry.txt,
-defaulting to /output/entry.txt. Standard library only, deterministic,
-no network or model calls.
+The bounty asks for a funny admission naming a New Year's resolution
+and the way it collapsed. This program stores that admission below and
+saves it as entry.txt inside the folder named by MAKEFUN_OUTPUT_DIR,
+falling back to /output when the variable is absent.
 """
 
 import os
+from pathlib import Path
 
-LINE = (
+CONFESSION = (
     "I resolved: no alcohol this year. At 12:04 a.m., I toasted that with "
     "champagne I'd rebranded as sparkling accountability."
 )
+# The sealed scorer accepts between 1 and 160 characters.
+CHARACTER_CAP = 160
 
 
-def main() -> None:
-    assert 1 <= len(LINE) <= 160 and LINE.strip()
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(output_dir, exist_ok=True)
-    path = os.path.join(output_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as handle:
-        handle.write(LINE)
-    os.chmod(path, 0o644)
+def destination() -> Path:
+    folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    folder.mkdir(parents=True, exist_ok=True)
+    return folder / "entry.txt"
+
+
+def run() -> None:
+    text = CONFESSION.strip()
+    if not 1 <= len(text) <= CHARACTER_CAP:
+        raise ValueError("confession must fit the 160-character gate")
+    target = destination()
+    target.write_text(text, encoding="utf-8")
+    target.chmod(0o644)
 
 
 if __name__ == "__main__":
-    main()
+    run()
