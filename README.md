@@ -15,4 +15,4 @@ python3 main.py
 ```
 
 Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-Standard library only.
+Standard library only, deterministic, no network or model calls.
