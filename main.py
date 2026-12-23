@@ -8,8 +8,8 @@ defaulting to /output/entry.txt. Standard library only.
 import os
 
 LINE = (
-    "I resolved to save money, then bought a $40 planner to track my "
-    "spending. Page one: 'planner, $40.' Still my best-documented mistake."
+    "I resolved: no alcohol this year. At 12:04 a.m., I toasted that with "
+    "champagne I'd rebranded as sparkling accountability."
 )
 
 
@@ -20,6 +20,7 @@ def main() -> None:
     path = os.path.join(output_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(LINE)
+    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
