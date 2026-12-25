@@ -6,7 +6,9 @@
 
 Entry for make.fun's "The Resolution I Already Broke: One Funny Line" bounty: a
 small Python program that writes one funny line (at most 160 characters)
-confessing the New Year's resolution already broken, and how.
+confessing the New Year's resolution already broken, and how. Final rebuild:
+an honesty resolution trapped at 12:02 a.m. into a permanent sister-in-law
+move-in, locked by the wife's instant text.
 
 ## Run
 

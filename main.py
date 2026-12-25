@@ -10,8 +10,9 @@ import os
 from pathlib import Path
 
 CONFESSION = (
-    "I resolved: no alcohol this year. At 12:04 a.m., I toasted that with "
-    "champagne I'd rebranded as sparkling accountability."
+    "I resolved: no more lying this year. At 12:02 a.m., my wife asked "
+    "if her sister could move in; I said yes, and she texted her "
+    "before I could blink: He agreed."
 )
 # The sealed scorer accepts between 1 and 160 characters.
 CHARACTER_CAP = 160
