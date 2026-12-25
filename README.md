@@ -6,10 +6,10 @@
 
 Entry for make.fun's "The Resolution I Already Broke: One Funny Line" bounty: a
 small Python program that writes one funny line (at most 160 characters)
-confessing the New Year's resolution already broken, and how. Final
-new-angle rebuild: an impulse-buy resolution dies at 12:03 a.m. when one
-tap buys a $499 nonrefundable pony the daughter names Cupcake, and the
-farm texts that delivery lands Friday.
+confessing the New Year's resolution already broken, and how. Final rebuild:
+a promise to lose 10kg by the first anniversary dies at 12:04, when Rosa
+catches the narrator eating the frozen top of their wedding cake, and her
+whispered verdict is the final word.
 
 ## Run
 

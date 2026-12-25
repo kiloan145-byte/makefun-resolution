@@ -5,18 +5,21 @@ and the way it collapsed. This program stores that admission below and
 saves it as entry.txt inside the folder named by MAKEFUN_OUTPUT_DIR,
 falling back to /output when the variable is absent.
 
-Final new-angle rebuild: an impulse-buy resolution dies at 12:03 a.m.
-when one tap buys a nonrefundable pony the narrator's daughter names
-Cupcake, and the farm's delivery text makes the loss permanent.
+Final rebuild: a promise to lose 10kg by the first anniversary dies at
+12:04, when Rosa catches the narrator eating the frozen top of their
+wedding cake -- the slice saved for that anniversary. The cake is gone
+for good, the marriage is suddenly the thing at stake, and her whispered
+verdict lands as the final word.
+136 of 160 characters, one line, no dependencies.
 """
 
 import os
 from pathlib import Path
 
 CONFESSION = (
-    "I resolved: no impulse buys this year. At 12:03 a.m., one tap "
-    "bought a $499 nonrefundable pony my daughter named Cupcake; "
-    "the farm texted: 'Delivery Friday.'"
+    "I resolved to lose 10kg by our first anniversary. At 12:04, Rosa "
+    "caught me eating our frozen wedding-cake top. She whispered: "
+    "'Divorce.'"
 )
 # The sealed scorer accepts between 1 and 160 characters.
 CHARACTER_CAP = 160
